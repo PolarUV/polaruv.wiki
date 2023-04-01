@@ -16,7 +16,7 @@
 
 7. Установить Conan
     
-       sudo pip3 install "conan==1.69.0"
+       sudo pip3 install "conan==1.59"
 
 8. Открыть файл настройки сетевого интерфейса `sudo nano /etc/network/interfaces` и настроить статический IP-адрес
 
