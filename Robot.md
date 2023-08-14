@@ -2,23 +2,7 @@
 1. Прошить карту памяти образом Raspberry Pi OS (x64) Lite
 2. Включить RPi, дождаться запуска и подключиться к ней по SSH
 3. Открыть настройки платы `sudo raspi-config` и включить интерфейсы `SPI`, `I2C` и `Serial`
-4. Открыть файл источников пакетного менеджера `sudo nano /etc/apt/sources.list` и добавить строчку
-
-       deb http://deb.debian.org/debian bullseye-backports main contrib non-free
-
-5. Обновить пакеты
-
-       sudo apt update && sudo apt -t bullseye-backports upgrade -y
-
-6. Установить необходимые пакеты
-   
-       sudo apt -t bullseye-backports install make cmake gcc g++ rsync gdb python3 python3-pip build-essential git screenfetch htop -y
-
-7. Установить Conan
-    
-       sudo pip3 install "conan==1.59"
-
-8. Открыть файл настройки сетевого интерфейса `sudo nano /etc/network/interfaces` и настроить статический IP-адрес
+4. Открыть файл настройки сетевого интерфейса `sudo nano /etc/network/interfaces` и настроить статический IP-адрес
 
        auto eth0
        iface eth0 inet static
