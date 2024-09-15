@@ -9,25 +9,3 @@
             address 192.168.1.25
             gateway 192.168.1.1
             netmask 255.255.255.0
-
-# Настройка драйверов для периферии
-
-1. Открыть файл конфигурации
-
-       sudo nano /boot/config.txt
-
-2. Добавить строчку для датчика глубины MS5837
-
-       dtoverlay=i2c-sensor,ms5837
-
-3. Добавить строчку для метеодатчика BME280
-
-       dtoverlay=i2c-sensor,bme280,addr=0x77
-
-4. Добавить строчку для датчика ориентации BNO055
-
-       dtoverlay=i2c-sensor,bno055
-
-5. Добавить строчку для АЦП ADS1115
-
-       dtoverlay=ads1115,cha_enable,chb_enable,cha_cfg=0,chb_cfg=3
