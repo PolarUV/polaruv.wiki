@@ -11,6 +11,15 @@
 ### Установка образа системы не raspberry pi
 TBD
 
+### Настройка сети - text user interface
+
+```bash
+sudo nmtui 
+```
+
+нужно включить проводное соединение, выставить ip в 192.168.1.25, mask 255.255.255.0 и gateway в 192.168.1.1
+
+
 ### Настройка сети
 
 ```bash
@@ -22,7 +31,7 @@ sudo nmcli c mod <connection name> ipv4.method manual ipv4.addresses 192.168.1.2
 sudo nmcli device
 ```
 
-### Настройка сети (устаревший метод)
+### Настройка сети - устаревший метод
 Открыть файл настройки сетевого интерфейса `sudo nano /etc/network/interfaces` и настроить статический IP-адрес
 ```
 auto eth0
