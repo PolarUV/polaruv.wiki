@@ -47,4 +47,4 @@ iface eth0 inet static
 ```
 
 ### Включение переферии
-Открыть настройки платы `sudo raspi-config` и включить интерфейсы `SPI`, `I2C` и `Serial`
+Открыть настройки платы `sudo raspi-config`, выбрать пункт Interface Options и перевести в состояние Enabled интерфейсы `SPI`, `I2C` и `Serial`
