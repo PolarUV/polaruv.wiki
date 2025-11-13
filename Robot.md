@@ -27,7 +27,7 @@ TBD
 
 - В случае ошибки «Remote Host Identification Has Changed» ввести в терминале команду 
 ```
-ssh-keygen -R <hostname>
+ssh-keygen -R 192.168.1.25
 ```
 
 ### Настройка сети 
